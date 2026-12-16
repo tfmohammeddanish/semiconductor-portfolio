@@ -1,0 +1,1 @@
+Open index.html in a browser. To publish, upload index.html to a GitHub Pages repository and enable Pages. No external dependencies. Website uses saved synthetic model outputs.
